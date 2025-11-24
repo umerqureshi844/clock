@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: black;
+}
+
+#anaClock{
+    background: url(analogClock2-removebg-preview.png)no-repeat;
+    height: 25vw;
+    width: 25vw;
+    margin: auto;
+    margin-top: 12vw;
+    background-size: 25vw;
+    border-radius: 50%;
+    position: relative;
+    color: white;
+    filter: invert(1);
+
+}
+
+
+#hourse, #minut, #second, #TimeSpeed{
+position: absolute;
+transform-origin: bottom;
+background-color: white;
+}
+
+#hourse{
+    height: 6vw;
+    width: 0.8vw;
+    margin-left: 12.3vw;
+    margin-top: 7.3vw;
+    border-radius: 12vw;
+    background-color: white;
+    filter: invert(1);
+}
+
+
+#minut{
+      height: 8.5vw;
+    width: 0.6vw;
+    margin-left: 12.5vw;
+    margin-top: 4.6vw;
+    border-radius: 12vw;
+    background-color: white;
+    filter: invert(1);
+
+}
+
+#second{
+   height: 9.2vw;
+    width: 0.4vw;
+    margin-left: 12.6vw;
+    margin-top: 4vw;
+    border-radius: 12vw;
+    background-color: red;
+    filter: invert(1);
+
+}
+
+#TimeSpeed{
+    height: 11vw;
+    width: 0.2vw;
+    margin-left: 12.7vw;
+    margin-top: 2.2vw;
+    border-radius: 12vw;
+    background-color: orange;
+    filter: invert(1);
+}
